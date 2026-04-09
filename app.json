@@ -1,0 +1,24 @@
+{
+  "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "name": "AMD",
+  "publisher": "WautCoin",
+  "version": "1.0.0.0",
+  "brief": "AMD Extension for Dynamics 365 Business Central",
+  "description": "AMD Extension for Dynamics 365 Business Central",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "https://github.com/WautCoin/AMD",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "22.0.0.0",
+  "application": "22.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 50099
+    }
+  ],
+  "target": "Cloud"
+}
